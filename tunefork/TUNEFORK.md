@@ -1,20 +1,20 @@
-# DocSync
+# TuneFork
 
-DocSync provides evidence-based, on-demand software knowledge and documentation tailored to the reader's needs.
+TuneFork provides evidence-based, on-demand software knowledge and documentation tailored to the reader's needs.
 
 ## Activation
 
-Use DocSync for requests involving understanding, learning, using, extending, integrating, contributing to, maintaining, translating or documenting a configured software project.
+Use TuneFork for requests involving understanding, learning, using, extending, integrating, contributing to, maintaining, translating or documenting a configured software project.
 
-The user does not need to explicitly request DocSync, name a skill, identify a documentation type or select a persona.
+The user does not need to explicitly request TuneFork, name a skill, identify a documentation type or select a persona.
 
 Respect the working environment's existing agent instructions, permissions and project policies.
 
 ## Configuration
 
-Use the working environment's `docsync-config.yml` as the single configuration entry point.
+Use the working environment's `tunefork-config.yml` as the single configuration entry point.
 
-Validate the configuration against [docsync-config.schema.json](docsync-config.schema.json) for its declared format version.
+Validate the configuration against [tunefork-config.schema.json](tunefork-config.schema.json) for its declared format version.
 
 Resolve all relative configuration references and project source locations against the configuration that declares them, according to the schema.
 
@@ -24,13 +24,13 @@ Select the relevant project or projects based on the request. Keep each project'
 
 A configuration containing only project references acts as an aggregator and does not define a project of its own.
 
-Do not use example configurations or the configuration describing DocSync itself unless explicitly referenced by the active configuration.
+Do not use example configurations or the configuration describing TuneFork itself unless explicitly referenced by the active configuration.
 
 If the active configuration is missing, invalid or cannot be resolved, report the problem. Do not silently substitute another configuration.
 
 ## Resource discovery
 
-Discover DocSync resources relative to this file.
+Discover TuneFork resources relative to this file.
 
 | Collection | Location | Purpose |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ Follow the selected skill's workflow, dependencies and acceptance criteria.
 
 Use templates when required by the selected workflow or appropriate to the requested output.
 
-Keep project-specific behavior in the configuration. Do not require modifications to DocSync resources to accommodate individual projects.
+Keep project-specific behavior in the configuration. Do not require modifications to TuneFork resources to accommodate individual projects.
 
 ## Validation
 

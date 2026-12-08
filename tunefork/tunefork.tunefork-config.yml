@@ -1,14 +1,14 @@
-# yaml-language-server: $schema=./docsync-config.schema.json
+# yaml-language-server: $schema=./tunefork-config.schema.json
 version: 1
 
 project:
-  name: DocSync
+  name: TuneFork
   description: On-demand documentation system.
-  website: https://github.com/Doc2Me/DocSync
+  website: https://github.com/ForksmithORG/TuneFork
 
 repositories:
   code:
-    url: https://github.com/Doc2Me/DocSync
+    url: https://github.com/ForksmithORG/TuneFork
     exclude:
       - "**/node_modules/**"
       - "**/vendor/**"
@@ -20,7 +20,7 @@ sources:
   decisions: []
   releases: []
   issue_trackers:
-    - https://github.com/Doc2Me/DocSync/issues
+    - https://github.com/ForksmithORG/TuneFork/issues
 
 governance:
   policy: Liberal contribution

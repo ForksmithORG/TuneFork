@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "DocSync configuration (version 1)",
-  "description": "Project discovery entry points and DocSync resource selection.",
+  "title": "TuneFork configuration (version 1)",
+  "description": "Project discovery entry points and TuneFork resource selection.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -28,7 +28,7 @@
     "version": {
       "const": 1,
       "type": "integer",
-      "description": "Configuration format version, not the project release or DocSync package version. Version 1 is currently required.",
+      "description": "Configuration format version, not the project release or TuneFork package version. Version 1 is currently required.",
       "examples": [
         1
       ]
@@ -44,7 +44,7 @@
           "$ref": "#/$defs/text",
           "description": "Project display name used to identify and scope documentation requests.",
           "examples": [
-            "DocSync",
+            "TuneFork",
             "Example Project"
           ]
         },
@@ -66,9 +66,9 @@
       "description": "Identity of the described software project. Required unless projects contains at least one configuration reference.",
       "examples": [
         {
-          "name": "DocSync",
+          "name": "TuneFork",
           "description": "On-demand documentation system.",
-          "website": "https://github.com/Doc2Me/DocSync"
+          "website": "https://github.com/ForksmithORG/TuneFork"
         }
       ]
     },
@@ -346,7 +346,7 @@
           ]
         }
       },
-      "description": "Controls eligibility of DocSync resource collections. Each collection defaults to all available resources; include and exclude are mutually exclusive.",
+      "description": "Controls eligibility of TuneFork resource collections. Each collection defaults to all available resources; include and exclude are mutually exclusive.",
       "examples": [
         {
           "personas": {
@@ -360,14 +360,14 @@
     },
     "projects": {
       "$ref": "#/$defs/locations",
-      "description": "References to additional DocSync configuration files, not project names. Each project retains independent context. Relative references resolve against the declaring configuration.",
+      "description": "References to additional TuneFork configuration files, not project names. Each project retains independent context. Relative references resolve against the declaring configuration.",
       "examples": [
         [
-          "./project-a.docsync-config.yml",
-          "./project-b.docsync-config.yml"
+          "./project-a.tunefork-config.yml",
+          "./project-b.tunefork-config.yml"
         ],
         [
-          "https://example.org/configs/project.docsync-config.yml"
+          "https://example.org/configs/project.tunefork-config.yml"
         ]
       ]
     }
@@ -497,7 +497,7 @@
           "$ref": "#/$defs/httpUrl",
           "description": "HTTP(S) URL of the remote Git repository. May be paired with path to identify the same checkout.",
           "examples": [
-            "https://github.com/Doc2Me/DocSync"
+            "https://github.com/ForksmithORG/TuneFork"
           ]
         },
         "path": {
@@ -552,7 +552,7 @@
       "description": "A named repository declaration. Provide url, path or both for the same repository. Omit filters for all files; include and exclude cannot coexist.",
       "examples": [
         {
-          "url": "https://github.com/Doc2Me/DocSync",
+          "url": "https://github.com/ForksmithORG/TuneFork",
           "exclude": [
             "**/node_modules/**",
             "**/vendor/**"
