@@ -13,7 +13,7 @@ Enable the reader to accomplish a defined real-world task.
 
 Read the project configuration before discovering standards or context. Apply the following rules independently to each collection:
 
-- **Standards:** Use the standards files explicitly selected in the configuration. If no selection is declared, read and apply every file in the DocSync `standards/` folder.
+- **Standards:** Use the standards files explicitly selected in the configuration. If no selection is declared, read and apply every file in the TuneFork `standards/` folder.
 - **Context:** Use the context files explicitly selected in the configuration. If no selection is declared, read and use every file in the project's `context/` folder.
 
 Honor configured locations and selection rules. Explicit configuration takes precedence over folder defaults; do not add default files to an explicitly configured selection. Discover files from the resolved folders rather than relying on fixed filenames or an index file. Report missing or inaccessible configured dependencies and do not silently substitute guessed content.

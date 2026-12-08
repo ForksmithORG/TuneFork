@@ -6,9 +6,9 @@ id: project
 
 ## Configuration
 
-Use the configuration selected for this invocation, validated against the DocSync configuration schema for its declared format version. The distributed default configuration describes DocSync itself; do not mistake it for the consuming project's configuration.
+Use the configuration selected for this invocation, validated against the TuneFork configuration schema for its declared format version. The distributed default configuration describes TuneFork itself; do not mistake it for the consuming project's configuration.
 
-Read `project.name`, `project.description` and `project.website` when present. These identify the project, state its purpose and provide a discovery entry point. Confirm material details in relevant project sources. If the description or website is omitted, discover it from the selected repository, its README, manifests or official project website. Do not assume that the DocSync installation is the project being documented.
+Read `project.name`, `project.description` and `project.website` when present. These identify the project, state its purpose and provide a discovery entry point. Confirm material details in relevant project sources. If the description or website is omitted, discover it from the selected repository, its README, manifests or official project website. Do not assume that the TuneFork installation is the project being documented.
 
 ## Scope
 
