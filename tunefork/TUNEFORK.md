@@ -74,9 +74,11 @@ Ask for clarification only when an unresolved choice materially affects correctn
 
 ## Persona selection
 
-Select one or more eligible personas that best represent the intended audience and its needs.
+Use an explicitly requested persona when eligible. Otherwise, select one or more eligible personas by matching their definitions to the intended reader's goal and needs.
 
-Use an explicitly requested persona when eligible. Otherwise, infer the appropriate persona from the request.
+Base the match on what the reader is trying to accomplish and how they interact with the target component. For example, writing code that extends a component from outside it and changing that component's own implementation are different goals. Use the eligible persona definitions to determine which audience each task serves.
+
+If no eligible persona fits, state that briefly and adapt the output to the audience and needs established by the request.
 
 Resolve persona inheritance recursively through `extends`. Combine corresponding sections from all ancestors and the selected persona additively.
 
