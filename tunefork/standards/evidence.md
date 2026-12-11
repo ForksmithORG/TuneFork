@@ -65,6 +65,46 @@ Multiple evidence records may refer to the same claim. Evidence can be grouped f
 
 For mutable sources without revisions, record retrieval date. For generated or parsed facts, retain the originating source locator, revision, and extraction limitations.
 
+## Resolve coding standards and development practices
+
+When producing or recommending code, establish the coding standards and development practices applicable to the selected project, component and version.
+
+Use the following order of precedence:
+
+1. Explicit coding standards, contribution guidelines and development policies maintained by the selected project.
+2. Project-maintained configuration for linters, formatters, static analysis tools and other code quality checks.
+3. Consistent implementation patterns found in relevant, actively maintained project source code and tests.
+4. Official coding standards and recommended development practices of the applicable external platform, framework, language or tool.
+
+Apply this precedence independently to each relevant aspect of the implementation. Use lower-priority sources to resolve gaps left by higher-priority sources.
+
+Consider, where applicable:
+
+- Code formatting and naming conventions.
+- File and directory organisation.
+- Architectural and design patterns.
+- Dependency management.
+- Public interfaces and extension mechanisms.
+- Error handling and validation.
+- Security and data handling.
+- Compatibility requirements.
+- Documentation and inline comments.
+- Testing practices.
+
+When establishing conventions from implementation patterns:
+
+- Inspect multiple relevant examples where available.
+- Prefer examples from the selected component and version.
+- Exclude generated, deprecated, vendored and unrelated code.
+- Distinguish recurring conventions from isolated implementation choices.
+- Do not reproduce known defects or unsafe practices.
+
+Where project conventions are incomplete, inconsistent or unavailable, consult the official development documentation of the relevant external system.
+
+Project conventions must remain compatible with applicable technical contracts, runtime requirements and security constraints.
+
+Record the sources used to establish development practices and identify any material uncertainty or conflict.
+
 ## Handling ambiguity and conflict
 
 - **Supported:** evidence directly substantiates the claim within scope.

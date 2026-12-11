@@ -46,6 +46,10 @@ For every code example, command and procedure:
 - Verify that the documented steps are in the correct order.
 - Verify that the stated results are supported by evidence.
 - Check for unintended side effects and destructive operations.
+- Verify that generated code follows the applicable coding standards and development practices established according to the evidence standard.
+- Verify consistency with comparable implementations in the selected project, including structure, naming, dependencies, error handling and documentation.
+- Apply available project-maintained code quality checks when feasible and authorized.
+- Identify and justify any necessary deviation from established project conventions.
 
 Prefer static inspection for checks that do not require execution.
 
@@ -59,6 +63,8 @@ When execution is necessary, feasible and authorized:
 When execution is not possible, perform static validation and report any remaining uncertainty.
 
 Distinguish between static validation and execution validation. Never claim execution that did not occur.
+
+For code or procedures that integrate with another system, verify the proposed behavior against both the selected project and the external system, using the applicable versions, public contracts, and development conventions.
 
 ## Requirements
 
