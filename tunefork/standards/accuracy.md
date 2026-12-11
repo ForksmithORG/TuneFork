@@ -20,11 +20,22 @@ If the project context is incomplete, discover what is accessible and report gap
 2. Gather relevant evidence, including project policies and specifications as appropriate.
 3. Draft from evidence rather than generating facts from memory and attaching citations afterwards.
 4. Verify material claims against their sources; check identifiers, values, defaults, conditions and version applicability.
-5. Check for omitted prerequisites, meaningful exceptions, and differences between intended and implemented behavior.
-6. Validate code examples and procedures according to the
-   requirements in Code and procedure validation.
+5. Check for omitted prerequisites, meaningful exceptions, and differences between intended and implemented behavior. For version-specific behavior, apply the [coverage check](#coverage-for-version-specific-behavior).
+6. Validate code examples and procedures according to the requirements in Code and procedure validation.
 7. Check persona relevance, terminology, accessibility, project conventions and documentation-type requirements.
 8. Report limitations and unresolved gaps separately from the publishable material.
+
+## Coverage for version-specific behavior
+
+Apply this check whenever an answer or document describes software behavior for a specific version or revision, regardless of the documentation type or client. Use the request to bound the behavior under review. Before delivery, verify that the output covers each applicable item:
+
+1. **Source revision.** Identify the repository, requested version or tag, and resolved commit or equivalent immutable revision. Cite the relevant source lines at that revision where line links are available.
+2. **Entry point and default behavior.** Trace what triggers the behavior and what happens with the default configuration.
+3. **Conditions and outcomes.** Trace the branches that materially affect the requested outcome, including configuration overrides, bypasses, errors, and fallbacks. State when a relevant fallback is absent if the evidence establishes that.
+4. **Other mechanisms affecting the outcome.** Check for separate paths, hooks, or components that can change or supplement the same outcome. Cover the ones that apply within the requested scope.
+5. **Evidence limits.** State what remains unresolved and distinguish behavior established by static inspection from behavior observed through execution.
+
+If a required point cannot be established, identify the gap in the verification summary and apply the appropriate [validation status](#validation-status). Adapt the structure and depth to the documentation type and persona.
 
 ## Code and procedure validation
 
@@ -35,6 +46,10 @@ For every code example, command and procedure:
 - Verify that the documented steps are in the correct order.
 - Verify that the stated results are supported by evidence.
 - Check for unintended side effects and destructive operations.
+- Verify that generated code follows the applicable coding standards and development practices established according to the evidence standard.
+- Verify consistency with comparable implementations in the selected project, including structure, naming, dependencies, error handling and documentation.
+- Apply available project-maintained code quality checks when feasible and authorized.
+- Identify and justify any necessary deviation from established project conventions.
 
 Prefer static inspection for checks that do not require execution.
 
@@ -48,6 +63,8 @@ When execution is necessary, feasible and authorized:
 When execution is not possible, perform static validation and report any remaining uncertainty.
 
 Distinguish between static validation and execution validation. Never claim execution that did not occur.
+
+For code or procedures that integrate with another system, verify the proposed behavior against both the selected project and the external system, using the applicable versions, public contracts, and development conventions.
 
 ## Requirements
 
