@@ -104,6 +104,8 @@ Always distinguish static validation from execution validation.
 
 ## Delivery
 
+Return the requested document in the project's format, plus verification summary (separate from the document if needed).
+
 Use this fixed Markdown block at the end of every generated response. Keep all nine fields in this order and use visible URLs so the sources survive copying from a terminal.
 
 ```markdown
