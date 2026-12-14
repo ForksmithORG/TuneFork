@@ -104,14 +104,29 @@ Always distinguish static validation from execution validation.
 
 ## Delivery
 
-Return the requested document in the project's format, plus a compact verification summary (separate from the document if needed):
+Use this fixed Markdown block at the end of every generated response. Keep all nine fields in this order and use visible URLs so the sources survive copying from a terminal.
 
-- Documentation type and resolved persona.
-- Project and inspected version/revision.
-- Evidence references or ledger.
-- Validation methods used and their results, including any necessary checks that could not be performed.
-- Unresolved gaps or conflicts.
-- Validation status.
+```markdown
+## Verification summary:
+
+- Documentation type: {documentation type}
+- Assumed persona: {persona name(s) or Unspecified}
+- Status: {verified | qualified | incomplete}
+- TuneFork release: {version/tag/commit}
+- Validation: {checks performed and their results}
+- Source availability: {material source access limitations or No limitations encountered}
+- Project revision: {Project/Package name - commit}
+- Project version: {Project/Package name - version/tag}
+- Unresolved: {unresolved questions or None}
+- Consulted resources:
+  - {resource title} — {full URL}
+```
+
+- **Assumed persona** records the persona actually used, including an explicitly requested persona. Use `Unspecified` when the response proceeds without one.
+- **TuneFork release** identifies the TuneFork revision that governed the response. **Project revision** and **Project version** identify the software inspected. For multiple projects or packages, use one nested bullet per entry. Use `Unestablished` for a value you couldn’t determine.
+- **Validation** records what was checked and the result. Distinguish schema validation, static source review, and runtime testing.
+- **Source availability** names any material source that could not be retrieved, its URL, and the access method that failed. **Unresolved** records what remains unknown after reviewing the available evidence.
+- **Consulted resources** lists the sources actually used to generate the response. Use commit-pinned URLs with line anchors where available. Use `None` when no linked resources were used.
 
 Do not publish, commit or create a pull request without user authorization. Never label unreviewed generated material as officially approved.
 
