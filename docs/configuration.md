@@ -12,7 +12,7 @@ project:
   name: My project
 ```
 
-`version` is the integer `1`. A project release is established from the requested scope and available evidence. `project` requires a non-blank `name` when present. If you omit `project`, supply at least one entry in `projects`.
+Current `version` is the integer `1`. A project release is established from the requested scope and available evidence. `project` requires a non-blank `name` when present. If you omit `project`, supply at least one entry in `projects`.
 
 ## Value types
 
@@ -58,7 +58,7 @@ repositories:
 
 ## Sources
 
-Every field in `sources` takes a locations list, even for one item. These lists are discovery starting points. Use [evidence rules](standards.md) to decide what each source establishes.
+Every field in `sources` takes a locations list, even for one item. These lists are discovery starting points. Use [evidence rules](./standards.md) to decide what each source establishes.
 
 | Field | Look here for |
 | --- | --- |
@@ -107,7 +107,7 @@ editorial:
 
 ## Resource selection
 
-`resources` maps [context](context.md), [personas](personas.md), [skills](skills.md), [standards](standards.md) and [templates](templates.md) to independent filters. Use exact IDs, including skill names. Paths and globs belong elsewhere. The filters cover shipped and project resources together.
+`resources` maps [context](context.md), [personas](personas.md), [skills](./skills.md), [standards](./standards.md) and [templates](templates.md) to independent filters. Use exact IDs, including skill names. Paths and globs belong elsewhere. The filters cover shipped and project resources together.
 
 | Collection value | Effect |
 | --- | --- |
