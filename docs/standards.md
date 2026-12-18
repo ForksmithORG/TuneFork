@@ -1,14 +1,58 @@
-# Standards reference
+# Standards
 
-[Component index](components.md) · [Selection rules](configuration.md#resource-selection) · [standards directory](../tunefork/standards/)
+Standards define the quality requirements that TuneFork-generated documentation must meet, regardless of who requests it, which AI assistant generates it, or which project it describes.
 
-## Shipped standards
+Table of contents:
 
-| ID | Review question | Effect |
-| --- | --- | --- |
-| [diataxis](../tunefork/standards/diataxis.md) | Does the form match the need? | Keep learning, doing, looking up facts and understanding distinct. Choose the audience separately. |
-| [evidence](../tunefork/standards/evidence.md) | What supports each material claim? | Identify source, scope, revision and uncertainty. Separate supported, inferred, disputed and unverified claims. |
-| [accuracy](../tunefork/standards/accuracy.md) | Can the reader rely on the result? | Check applicability, identifiers, conditions, omissions, examples and procedures. Report the checks performed. |
+- [What problems do standards solve?](#what-problems-do-standards-solve)
+- [How standards relate to other TuneFork components](#how-standards-relate-to-other-tunefork-components)
+- [Why separating standards from skills?](#why-separating-standards-from-skills)
+- [Definition and applicability](#definition-and-applicability)
+- [Evidence and checks](#evidence-and-checks)
+- [Verification summary](#verification-summary)
+- [Create standard](#create-standard)
+
+## What problems do standards solve?
+
+Without standards, the quality of generated documentation depends heavily on the AI assistant, the model and the individual prompt. Even a well-defined workflow can produce inaccurate, incomplete or inappropriate documentation.
+
+Standards establish shared requirements that apply across workflows and a consistent basis for generating, evaluating and verifying documentation.
+
+| Standard | Purpose | Problem it addresses |
+|---|---|---|
+| [Diátaxis](../tunefork/standards/diataxis.md) | Defines the purpose and characteristics of each documentation type. | Documentation that mixes learning, problem-solving, reference and explanation. |
+| [Evidence](../tunefork/standards/evidence.md) | Defines how information is discovered, evaluated and attributed to sources. | Unsupported claims, conflicting sources and outdated information. |
+| [Accuracy](../tunefork/standards/accuracy.md)  | Defines how generated content is checked and verification results are reported. | Incorrect instructions, untested examples, missing prerequisites and undisclosed uncertainty. |
+
+## How standards relate to other TuneFork components
+
+Each component answers a different question.
+
+| Component | Question |
+|---|---|
+| Configuration | Which project are we documenting? |
+| Context | Where do we find and how do we interpret project knowledge? |
+| Persona | Who are we documenting it for? |
+| Skill | How do we accomplish the requested task? |
+| Template | How should the output be structured? |
+| **Standard** | **What requirements must the result meet to be considered acceptable?** |
+
+## Why separating standards from skills?
+
+The same quality requirement can apply to multiple workflows.
+
+For example, a tutorial, how-to guide, reference and explanation all need accurate information supported by evidence. Defining these requirements separately allows TuneFork to maintain them in one place and apply them consistently across skills.
+
+It also allows projects to introduce their own quality requirements without rewriting existing workflows.
+
+Examples of custom standards could include:
+
+- Accessibility requirements for documentation.
+- Internationalisation and translation readiness.
+- Backward compatibility coverage.
+- API documentation completeness.
+- Inclusive language.
+- Security and privacy requirements.
 
 ## Definition and applicability
 
@@ -54,6 +98,6 @@ The summary can be separate from publishable copy when appropriate.
 | `incomplete` | A critical prerequisite or source is missing and prevents a trustworthy result. |
 | `unestablished` | Unknown revision or version information. |
 
-## Add standard
+## Create standard
 
-For additional standards see [Create a standard](extending/create-standard.md) guide.
+For adding custom standards see [Create a standard](extending/create-standard.md) guide.
