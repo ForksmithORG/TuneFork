@@ -12,7 +12,7 @@ project:
   name: My project
 ```
 
-`version` is the integer `1`. A project release is established from the requested scope and available evidence. `project` requires a nonblank `name` when present. If you omit `project`, supply at least one entry in `projects`.
+`version` is the integer `1`. A project release is established from the requested scope and available evidence. `project` requires a non-blank `name` when present. If you omit `project`, supply at least one entry in `projects`.
 
 ## Value types
 
