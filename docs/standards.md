@@ -29,11 +29,11 @@ Standards establish shared requirements that apply across workflows and a consis
 Each component answers a different question.
 
 | Component | Question |
-|---|---|
-| Configuration | Which project are we documenting? |
+|---:|---|
+| [Configuration](./configuration.md) | Which project are we documenting? |
 | Context | Where do we find and how do we interpret project knowledge? |
 | Persona | Who are we documenting it for? |
-| Skill | How do we accomplish the requested task? |
+| [Skill](./skills.md) | How do we accomplish the requested task? |
 | Template | How should the output be structured? |
 | **Standard** | **What requirements must the result meet to be considered acceptable?** |
 
@@ -92,7 +92,7 @@ The [accuracy standard](../tunefork/standards/accuracy.md#delivery) specifies th
 The summary can be separate from publishable copy when appropriate.
 
 | Status | What it means |
-| --- | --- |
+| ---: | --- |
 | `verified` | Material claims have support and necessary checks passed. |
 | `qualified` | The result is useful with identified limitations or incomplete checks. |
 | `incomplete` | A critical prerequisite or source is missing and prevents a trustworthy result. |
