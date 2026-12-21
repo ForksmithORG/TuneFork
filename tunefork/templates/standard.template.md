@@ -3,6 +3,11 @@ id: ""
 ---
 
 # [Quality requirement]
+<!--
+If it doesn't exist, create `.tunefork/` directory in the same level with `tunefork-config.yml` file (usually project root). Copy this file to .tunefork/standard/<id>.md.
+
+Choose a unique lowercase ID, e.g. `accessibility`. Replace section description with actual standard's facts. Keep changing facts in their original sources. Remove this comment and any unused sections.
+-->
 
 ## Purpose
 

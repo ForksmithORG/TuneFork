@@ -6,6 +6,11 @@ extends: []
 ---
 
 # Persona: [Name]
+<!--
+If it doesn't exist, create `.tunefork/` directory in the same level with `tunefork-config.yml` file (usually project root). Copy this file to .tunefork/persona/<id>.md.
+
+Choose a unique lowercase ID, e.g. `documentation-contributor`. Replace section description with actual persona's facts. Keep changing facts in their original sources. Remove this comment and any unused sections.
+-->
 
 ## Profile
 
