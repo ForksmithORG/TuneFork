@@ -6,6 +6,14 @@ In this guide, we'll take a look at a software `Release writer`.
 
 A release writer documents changes and contributes the result for review. Reuse the [Documentarian](../../tunefork/personas/documentarian.md) and [Contributor](../../tunefork/personas/contributor.md) requirements.
 
+Steps:
+
+1. [Define new persona](#1-define-new-persona)
+2. [Include specifics](#2-include-specifics)
+3. [Check availability](#3-check-availability)
+4. [Testing](#4-testing)
+5. [If the result differs](#if-the-result-differs)
+
 ## 1. Define new persona
 
 Copy the [`persona.template.md`](../../tunefork/templates/persona.template.md) file as `.tunefork/personas/release-writer.md`. Define ID, name, description and extends in document's YAML front matter.
@@ -85,7 +93,7 @@ resources:
     exclude: [translator]
 ```
 
-## 3. Testing
+## 4. Testing
 
 Try it in a fresh conversation. E.g.:
 

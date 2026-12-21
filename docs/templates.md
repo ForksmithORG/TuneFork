@@ -6,6 +6,16 @@ Their purpose is to establish consistency, predictability and completeness where
 
 Templates are optional unless required by a particular workflow. Where no applicable template is available or required, TuneFork determines the appropriate structure based on the reader's needs, documentation type and subject matter.
 
+Table of contents:
+
+- [What problems do templates solve?](#what-problems-do-templates-solve)
+- [Types of templates in TuneFork](#types-of-templates-in-tunefork)
+  1. [Resource templates](#1-resource-templates)
+  2. [Output templates](#2-output-templates)
+- [Selectable output templates](#selectable-output-templates)
+- [Create a template](#create-a-template)
+
+
 ## What problems do templates solve?
 
 | Problem | How templates address it |
