@@ -31,7 +31,7 @@ Resource templates help people extend TuneFork itself. They describe the structu
 | [Persona](../tunefork/templates/persona.template.md) | Define an audience, its goals, knowledge and information needs. |
 | [Skill](../tunefork/templates/skill.template.md) | Define a workflow, dependencies, expected outcomes and acceptance criteria. |
 | [Standard](../tunefork/templates/standard.template.md) | Define quality requirements and verification criteria. |
-| Context | Define how a particular area of knowledge is discovered and interpreted. |
+| [Context](../tunefork/templates/context.template.md) | Define how a particular area of knowledge is discovered and interpreted. |
 
 These templates make TuneFork's architecture easier to understand and extend without requiring contributors to reverse-engineer existing resources.
 
@@ -117,5 +117,6 @@ Copy a scaffold and fill its placeholders in the destination file. The blank fro
 | [Persona](../tunefork/templates/persona.template.md) | `personas/<id>.md` | ID, name, description and optional parents |
 | [Skill](../tunefork/templates/skill.template.md) | `skills/<name>/SKILL.md` | Name and description |
 | [Standard](../tunefork/templates/standard.template.md) | `standards/<id>.md` | ID |
+| [Context](../tunefork/templates/context.template.md) | `context/<id>.md` | ID |
 
 See [Create a template](extending/create-template.md) guide.

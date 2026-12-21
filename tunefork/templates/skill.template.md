@@ -4,6 +4,11 @@ description: ""
 ---
 
 # [Action and subject]
+<!--
+If it doesn't exist, create `.tunefork/` directory in the same level with `tunefork-config.yml` file (usually project root). Copy this file to .tunefork/skills/<name>/SKILL.md.
+
+Choose a unique lowercase name, e.g `generate-field-guide`. Replace sections description with actual skill's facts. Keep changing facts in their original sources. Remove this comment and any unused sections.
+-->
 
 ## Objective
 
