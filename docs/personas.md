@@ -104,6 +104,6 @@ Additive inheritance allows projects to reuse these existing definitions and des
 
 Projects can define custom personas to reflect their own audiences and responsibilities, which usually span several existing personas. A custom persona can be created independently or extend one or more existing personas, inheriting their requirements and introducing additional ones.
 
-More often than not, projects will need some kind of combination of existing personas. Before deciding to create a new one, get familiar with [default ones](../tunefork/personas/) and do consider [extending a persona](extending/extend-persona.md).
+More often than not, projects will need some kind of combination of existing personas. Before deciding to create a new one, get familiar with [default ones](../tunefork/personas/) and do consider [extending a persona](./guides/extend-persona.md).
 
-If the required persona has too little commons with default personas, follow the [Create a persona](extending/create-persona.md) guide.
+If the required persona has too little commons with default personas, follow the [Create a persona](./guides/create-persona.md) guide.
