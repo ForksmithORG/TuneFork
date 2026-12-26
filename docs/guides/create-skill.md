@@ -14,7 +14,7 @@ Steps:
 
 ## 1. Create the skill directory
 
-In the directory containing your `tunefork-config.yml` file (usually project's root), create `skills` directory. Inside of it, create directory for the skill. Choose a unique, descriptive name that reflects the task the skill performs. 
+In the directory containing your `tunefork-config.yml` file (usually project's root), create `.tunefork/skills` directory. Inside of it, create directory for the skill. Choose a unique, descriptive name that reflects the task the skill performs. 
 
 ```plaintext
 .tunefork/
