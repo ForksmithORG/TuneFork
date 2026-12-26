@@ -69,15 +69,20 @@ For example, project includes only `developer` and `contributor`.
 ```yaml
 resources:
   personas:
-    include: [developer, contributor]
+    include: 
+      - developer
+      - contributor
 ```
 
-You need to add both `support-engineer`.
+You need to add `support-engineer`.
 
-```yaml
+```diff
 resources:
   personas:
-    include: [developer, contributor, support-engineer]
+    include: 
+      - developer
+      - contributor
++     - support-engineer
 ```
 
 Or your project excludes `documentarian` and `translator`.
@@ -85,7 +90,9 @@ Or your project excludes `documentarian` and `translator`.
 ```yaml
 resources:
   personas:
-    exclude: [documentarian, translator]
+    exclude: 
+      - documentarian
+      - translator
 ```
 
 Your new persona is already included by default.

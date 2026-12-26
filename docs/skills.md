@@ -82,4 +82,4 @@ A skill lives in `./tunefork/skills/<name>/SKILL.md`. Front matter contains `nam
 
 ## Create a SKILL
 
-Projects can introduce custom skills to support their own processes, recurring tasks and specialised documentation needs. To create a new SKILL, see [Create a skill](extending/create-skill.md) guide.
+Projects can introduce custom skills to support their own processes, recurring tasks and specialised documentation needs. To create a new SKILL, see [Create a skill](./guides/create-skill.md) guide.

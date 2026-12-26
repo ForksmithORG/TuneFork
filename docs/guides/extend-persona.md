@@ -66,15 +66,21 @@ For example, project includes only `developer` and `contributor`.
 ```yaml
 resources:
   personas:
-    include: [developer, contributor]
+    include: 
+      - developer 
+      - contributor
 ```
 
 You need to add both `release-writer` and its dependency `documentarian`.
 
-```yaml
+```diff
 resources:
   personas:
-    include: [developer, contributor, release-writer, documentarian]
+    include: 
+      - developer 
+      - contributor
++     - release-writer 
++     - documentarian
 ```
 
 Or your project excludes `documentarian` and `translator`.
@@ -82,15 +88,19 @@ Or your project excludes `documentarian` and `translator`.
 ```yaml
 resources:
   personas:
-    exclude: [documentarian, translator]
+    exclude: 
+      - documentarian
+      - translator
 ```
 
 Your new persona is already included by default but you need to include its dependency `documentarian` as well.
 
-```yaml
+```diff
 resources:
   personas:
-    exclude: [translator]
+    exclude: 
+-     - documentarian
+      - translator
 ```
 
 ## 4. Testing
