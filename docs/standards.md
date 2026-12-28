@@ -31,10 +31,10 @@ Each component answers a different question.
 | Component | Question |
 |---:|---|
 | [Configuration](./configuration.md) | Which project are we documenting? |
-| Context | Where do we find and how do we interpret project knowledge? |
-| Persona | Who are we documenting it for? |
+| [Context](./context.md) | Where do we find and how do we interpret project knowledge? |
+| [Persona](./personas.md) | Who are we documenting it for? |
 | [Skill](./skills.md) | How do we accomplish the requested task? |
-| Template | How should the output be structured? |
+| [Template](./templates.md) | How should the output be structured? |
 | **Standard** | **What requirements must the result meet to be considered acceptable?** |
 
 ## Why separating standards from skills?
@@ -100,4 +100,4 @@ The summary can be separate from publishable copy when appropriate.
 
 ## Create standard
 
-For adding custom standards see [Create a standard](extending/create-standard.md) guide.
+For adding custom standards see [Create a standard](./guides/create-standard.md) guide.
