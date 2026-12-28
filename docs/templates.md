@@ -6,6 +6,16 @@ Their purpose is to establish consistency, predictability and completeness where
 
 Templates are optional unless required by a particular workflow. Where no applicable template is available or required, TuneFork determines the appropriate structure based on the reader's needs, documentation type and subject matter.
 
+Table of contents:
+
+- [What problems do templates solve?](#what-problems-do-templates-solve)
+- [Types of templates in TuneFork](#types-of-templates-in-tunefork)
+  1. [Resource templates](#1-resource-templates)
+  2. [Output templates](#2-output-templates)
+- [Selectable output templates](#selectable-output-templates)
+- [Create a template](#create-a-template)
+
+
 ## What problems do templates solve?
 
 | Problem | How templates address it |
@@ -106,17 +116,6 @@ A skill can require a template, or the assistant can select an eligible template
 
 A template arranges information. It cannot supply missing evidence, change a persona or remove required verification. TuneFork keeps unresolved facts visible and removes drafting prompts from the completed result.
 
-## Create a template
+## Create an output template
 
-A project can introduce its own templates to reflect existing documentation practices, publishing requirements and organisational conventions.
-
-Copy a scaffold and fill its placeholders in the destination file. The blank front matter belongs to the future resource. These files have no selectable template ID.
-
-| Scaffold | Destination under `.tunefork/` | Identity to supply |
-| --- | --- | --- |
-| [Persona](../tunefork/templates/persona.template.md) | `personas/<id>.md` | ID, name, description and optional parents |
-| [Skill](../tunefork/templates/skill.template.md) | `skills/<name>/SKILL.md` | Name and description |
-| [Standard](../tunefork/templates/standard.template.md) | `standards/<id>.md` | ID |
-| [Context](../tunefork/templates/context.template.md) | `context/<id>.md` | ID |
-
-See [Create a template](extending/create-template.md) guide.
+A project can introduce its own output templates to reflect existing documentation practices, publishing requirements and organisational conventions. See [Create an output template](./guides/create-output-template.md) guide.

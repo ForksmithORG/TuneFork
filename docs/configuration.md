@@ -1,6 +1,6 @@
 # Configuration reference
 
-[Format 1 schema](../tunefork/tunefork-config.schema.json) · [Entry point](../tunefork/TUNEFORK.md#configuration) · [Resource selection](#resource-selection)
+[Format schema](../tunefork/tunefork-config.schema.json) · [Entry point](../tunefork/TUNEFORK.md#configuration)
 
 The active `tunefork-config.yml` defines which project the assistant is documenting. All keys below are optional except the format version and the identity or reference requirements. Unknown keys are rejected by the format. The schema describes allowed values and supports editor assistance. The extension workflow requires no schema validator for now.
 

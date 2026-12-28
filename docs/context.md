@@ -110,4 +110,4 @@ The shipped documentation workflows read all eligible context by default. A cont
 
 ## Create context
 
-Projects can introduce additional context resources to support specialised knowledge discovery and interpretation. See [Add context](extending/add-context.md) guide.
+Projects can introduce additional context resources to support specialised knowledge discovery and interpretation. See [Add context](./guides/add-context.md) guide.
