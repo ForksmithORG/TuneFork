@@ -116,17 +116,6 @@ A skill can require a template, or the assistant can select an eligible template
 
 A template arranges information. It cannot supply missing evidence, change a persona or remove required verification. TuneFork keeps unresolved facts visible and removes drafting prompts from the completed result.
 
-## Create a template
+## Create an output template
 
-A project can introduce its own templates to reflect existing documentation practices, publishing requirements and organisational conventions.
-
-Copy a scaffold and fill its placeholders in the destination file. The blank front matter belongs to the future resource. These files have no selectable template ID.
-
-| Scaffold | Destination under `.tunefork/` | Identity to supply |
-| --- | --- | --- |
-| [Persona](../tunefork/templates/persona.template.md) | `personas/<id>.md` | ID, name, description and optional parents |
-| [Skill](../tunefork/templates/skill.template.md) | `skills/<name>/SKILL.md` | Name and description |
-| [Standard](../tunefork/templates/standard.template.md) | `standards/<id>.md` | ID |
-| [Context](../tunefork/templates/context.template.md) | `context/<id>.md` | ID |
-
-See [Create a template](extending/create-template.md) guide.
+A project can introduce its own output templates to reflect existing documentation practices, publishing requirements and organisational conventions. See [Create an output template](./guides/create-output-template.md) guide.
